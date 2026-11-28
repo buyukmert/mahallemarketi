@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mahalle Marketi Destek</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Düzen: dükkân tabelası gibi koyu yeşil bir başlık bandı, altında tek sütun okunur metin. */
+:root {
+  --bg: #ffffff;
+  --fg: #1d2421;
+  --muted: #5a6661;
+  --sign: #173a2e;
+  --sign-fg: #f3efe4;
+  --accent: #c8102e;
+  --rule: #dfe4e1;
+  --panel: #f2f5f3;
+  --display: "Barlow Condensed", "Arial Narrow", "Helvetica Neue", sans-serif;
+  --body: "Inter", -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #121715; --fg: #e6ebe8; --muted: #9aa8a2; --sign: #0e241c; --sign-fg: #f3efe4;
+    --accent: #ff5a6e; --rule: #26302c; --panel: #1a211e; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #121715; --fg: #e6ebe8; --muted: #9aa8a2; --sign: #0e241c; --sign-fg: #f3efe4;
+  --accent: #ff5a6e; --rule: #26302c; --panel: #1a211e; color-scheme: dark;
+}
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 16px; line-height: 1.6; }
+.band {
+  background: var(--sign); color: var(--sign-fg);
+  margin-top: calc(-1 * env(safe-area-inset-top, 0px));
+  padding-top: calc(env(safe-area-inset-top, 0px) + 2.5rem); padding-bottom: 2rem;
+}
+.wrap {
+  max-width: 680px; margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.kicker { font-family: var(--display); font-weight: 600; letter-spacing: 0.18em; font-size: 0.85rem; opacity: 0.75; text-transform: uppercase; }
+h1 { font-family: var(--display); font-weight: 700; font-size: clamp(2.2rem, 7vw, 3.2rem); line-height: 1; margin: 0.4rem 0 0.6rem; text-wrap: balance; }
+.updated { font-size: 0.9rem; opacity: 0.75; }
+main { padding-block: 2rem 3rem; }
+.summary { background: var(--panel); border-left: 4px solid var(--accent); padding: 1rem 1.1rem; font-size: 1.05rem; font-weight: 500; }
+h2 { font-family: var(--display); font-weight: 700; font-size: 1.45rem; letter-spacing: 0.01em; margin: 2rem 0 0.3rem; text-wrap: balance; }
+p { margin: 0.4rem 0; max-width: 65ch; }
+a { color: var(--accent); }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.contact { font-weight: 600; user-select: all; word-break: break-all; }
+footer { border-top: 1px solid var(--rule); padding-block: 1.2rem 2rem; color: var(--muted); font-size: 0.85rem; }
+</style>
+<style>
+h1 { font-family: var(--display); font-size: 2.4rem; margin: 0; letter-spacing: .04em; }
+.card { background: var(--panel); border: 1px solid var(--rule); border-radius: 10px; padding: 1rem 1.2rem; margin: 1rem 0; }
+a { color: var(--accent); }
+dt { font-weight: 600; margin-top: 1rem; }
+dd { margin: .2rem 0 0; color: var(--muted); }
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap"><h1>MAHALLE MARKETİ</h1><p>Destek · Support</p></div></header>
+<main class="wrap" style="padding-bottom:3rem">
+<div class="card">
+<p><strong>Bize yazın / Contact us:</strong> <a href="mailto:morokyanus34@gmail.com">morokyanus34@gmail.com</a><br>
+Genelde 2 iş günü içinde cevap veriyoruz. · We usually reply within 2 business days.</p>
+</div>
+<h2>Sık sorulanlar</h2>
+<dl>
+<dt>Satın aldığım paket gelmedi.</dt>
+<dd>Mağaza sayfasının altındaki “satın alımları geri yükle” bağlantısına dokunun. Sorun sürerse Apple makbuzunuzla bize yazın.</dd>
+<dt>İlerlemem kayboldu.</dt>
+<dd>İlerleme yalnızca cihazınızda saklanır. Oyunu silmek kaydı da siler.</dd>
+<dt>Oyunda reklam var mı?</dt>
+<dd>Hayır. Oyunda reklam ve takip yoktur.</dd>
+</dl>
+<h2>FAQ</h2>
+<dl>
+<dt>My purchase didn't arrive.</dt>
+<dd>Tap “restore purchases” at the bottom of the shop. If it persists, email us with your Apple receipt.</dd>
+<dt>I lost my progress.</dt>
+<dd>Progress is stored only on your device. Deleting the game deletes the save.</dd>
+<dt>Are there ads?</dt>
+<dd>No. The game has no ads and no tracking.</dd>
+</dl>
+<p><a href="privacy.html">Gizlilik Politikası · Privacy Policy</a></p>
+</main>
+</body>
+</html>

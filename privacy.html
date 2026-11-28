@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mahalle Marketi Gizlilik Politikası</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Düzen: dükkân tabelası gibi koyu yeşil bir başlık bandı, altında tek sütun okunur metin. */
+:root {
+  --bg: #ffffff;
+  --fg: #1d2421;
+  --muted: #5a6661;
+  --sign: #173a2e;
+  --sign-fg: #f3efe4;
+  --accent: #c8102e;
+  --rule: #dfe4e1;
+  --panel: #f2f5f3;
+  --display: "Barlow Condensed", "Arial Narrow", "Helvetica Neue", sans-serif;
+  --body: "Inter", -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #121715; --fg: #e6ebe8; --muted: #9aa8a2; --sign: #0e241c; --sign-fg: #f3efe4;
+    --accent: #ff5a6e; --rule: #26302c; --panel: #1a211e; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #121715; --fg: #e6ebe8; --muted: #9aa8a2; --sign: #0e241c; --sign-fg: #f3efe4;
+  --accent: #ff5a6e; --rule: #26302c; --panel: #1a211e; color-scheme: dark;
+}
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 16px; line-height: 1.6; }
+.band {
+  background: var(--sign); color: var(--sign-fg);
+  margin-top: calc(-1 * env(safe-area-inset-top, 0px));
+  padding-top: calc(env(safe-area-inset-top, 0px) + 2.5rem); padding-bottom: 2rem;
+}
+.wrap {
+  max-width: 680px; margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.kicker { font-family: var(--display); font-weight: 600; letter-spacing: 0.18em; font-size: 0.85rem; opacity: 0.75; text-transform: uppercase; }
+h1 { font-family: var(--display); font-weight: 700; font-size: clamp(2.2rem, 7vw, 3.2rem); line-height: 1; margin: 0.4rem 0 0.6rem; text-wrap: balance; }
+.updated { font-size: 0.9rem; opacity: 0.75; }
+main { padding-block: 2rem 3rem; }
+.summary { background: var(--panel); border-left: 4px solid var(--accent); padding: 1rem 1.1rem; font-size: 1.05rem; font-weight: 500; }
+h2 { font-family: var(--display); font-weight: 700; font-size: 1.45rem; letter-spacing: 0.01em; margin: 2rem 0 0.3rem; text-wrap: balance; }
+p { margin: 0.4rem 0; max-width: 65ch; }
+a { color: var(--accent); }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.contact { font-weight: 600; user-select: all; word-break: break-all; }
+footer { border-top: 1px solid var(--rule); padding-block: 1.2rem 2rem; color: var(--muted); font-size: 0.85rem; }
+</style>
+</head>
+<body>
+
+
+<header class="band">
+  <div class="wrap">
+    <div class="kicker">Mahalle Marketi · iOS oyunu</div>
+    <h1>Gizlilik Politikası</h1>
+    <div class="updated">Son güncelleme: 28 Kasım 2026</div>
+  </div>
+</header>
+
+<main class="wrap">
+  <p class="summary">Mahalle Marketi senden hiçbir kişisel veri toplamaz, saklamaz ya da kimseyle paylaşmaz.</p>
+
+  <p>Bu sayfa, Mahalle Marketi geliştiricisi tarafından yayınlanan Mahalle Marketi iOS oyununun kişisel verilerle ilgili uygulamalarını açıklar.</p>
+
+  <h2>Cihazında kalan bilgiler</h2>
+  <p>Oyundaki ilerlemen (gün, kasa, dükkân durumu, seviye ve ayarlar) yalnızca kendi cihazında saklanır. Bu bilgiler hiçbir sunucuya gönderilmez ve bize ulaşmaz. Oyunu sildiğinde bu bilgiler de silinir.</p>
+
+  <h2>Hesap</h2>
+  <p>Oyunda hesap açma ya da giriş yapma yoktur. Ad, e-posta, telefon gibi hiçbir bilgi istenmez.</p>
+
+  <h2>Reklam ve analiz</h2>
+  <p>Oyunda reklam yoktur. Kullanımını izleyen analiz ya da takip araçları kullanılmaz. Oyun, Apple'ın Uygulama Takip Şeffaflığı kapsamında hiçbir takip yapmaz.</p>
+
+  <h2>Uygulama içi satın alımlar</h2>
+  <p>Oyunda isteğe bağlı satın alımlar vardır. Ödemeler tamamen Apple tarafından App Store üzerinden alınır; kart ve ödeme bilgilerin bize ulaşmaz. Satın alımlar <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple'ın gizlilik politikasına</a> tabidir.</p>
+
+  <h2>Çocuklar</h2>
+  <p>Oyun her yaştan oyuncuya uygundur ve çocuklardan bilerek hiçbir kişisel veri toplamaz.</p>
+
+  <h2>KVKK</h2>
+  <p>Oyun, 6698 sayılı Kişisel Verilerin Korunması Kanunu kapsamında kişisel veri işlemez. Bu nedenle bizim tarafımızda silinecek, düzeltilecek ya da aktarılacak bir verin bulunmaz.</p>
+
+  <h2>Değişiklikler</h2>
+  <p>Oyuna ileride reklam, çevrimiçi özellik ya da veri toplayan başka bir işlev eklenirse bu politika güncellenir ve yeni hali bu sayfada yayınlanır.</p>
+
+  <h2>İletişim</h2>
+  <p>Soruların için: <span class="contact" id="contact">morokyanus34@gmail.com</span></p>
+</main>
+
+<footer>
+  <div class="wrap">Mahalle Marketi'deki tüm marka, dükkân ve kişi isimleri hayal ürünüdür.</div>
+</footer>
+
+<section class="wrap" lang="en" style="padding-bottom:3rem">
+<hr style="border:0;border-top:1px solid var(--rule);margin:2rem 0">
+<h2>Privacy Policy (English)</h2>
+<p>Mahalle Marketi does not collect, store or share any personal data. Your progress is saved only on your device and is never sent to a server. There are no accounts, no ads, no analytics and no tracking. In-app purchases are handled entirely by Apple; we never receive your payment details. If a future version adds features that collect data, this page will be updated first.</p>
+<p>Contact: <a href="mailto:morokyanus34@gmail.com">morokyanus34@gmail.com</a></p>
+</section>
+
+</body>
+</html>
